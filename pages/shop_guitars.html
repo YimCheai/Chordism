@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Chordism — shop</title>
+  <style>
+    /* reset */
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      height: 100%;
+      width: 100%;
+      background: #ffffff;
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+
+    /* main empty canvas sized 1920 x 3982 */
+    .page {
+      width: 1920px;
+      height: 3982px;
+      margin: 0 auto;
+      background: #ffffff;
+    }
+
+    @media (max-width:1920px) {
+      .page {
+        transform: scale(0.9);
+        transform-origin: top center;
+      }
+    }
+
+    /* 폰트 불러오기 */
+    @font-face {
+      font-family: 'Pretendard-Regular';
+      src: url('../assets/fonts/Pretendard-Regular.woff2') format('woff2');
+      font-weight: 400;
+      font-style: normal;
+    }
+    @font-face {
+      font-family: 'Pretendard-SemiBold';
+      src: url('../assets/fonts/Pretendard-SemiBold.woff2') format('woff2');
+      font-weight: 600;
+      font-style: normal;
+    }
+    @font-face {
+      font-family: 'Pretendard-Medium';
+      src: url('../assets/fonts/Pretendard-Medium.woff2') format('woff2');
+      font-weight: 500;
+      font-style: normal;
+    }
+
+    /* 로고 스타일 */
+    .shop-logo {
+      display: block;
+      margin: 48px auto 0;
+      width: auto;
+      height: 80px;
+    }
+
+    /* 상단 메뉴 - 왼쪽 */
+    .top-menu {
+      position: absolute;
+      top: 30px;
+      left: 30px;
+      display: flex;
+      gap: 65px;
+    }
+
+    /* 상단 메뉴 - 오른쪽 */
+    .right-menu {
+      position: absolute;
+      top: 30px;
+      right: 30px;
+      display: flex;
+      gap: 65px;
+    }
+
+    .menu {
+      font-size: 15px;
+      color: #000000;
+      text-decoration: none;
+      cursor: pointer;
+    }
+
+    .all-products {
+      font-family: 'Pretendard-Regular';
+    }
+
+    .basses, .login, .bag {
+      font-family: 'Pretendard-Regular';
+    }
+
+    .guitars{
+        font-family: 'Pretendard-SemiBold';
+    }
+
+    /* ✅ 상단 회색 박스 */
+    .top-bar {
+      position: absolute;
+      top: 160px;
+      left: 0;
+      right: 0;
+      height: 52px;
+      background-color: #F4F4F4;
+      display: flex;
+      align-items: center; /* 세로 중앙 정렬 */
+      padding-left: 70px;  /* 왼쪽 여백 */
+      z-index: 50;
+    }
+
+    /* ✅ 회색 박스 내부 텍스트 */
+    .top-bar-text {
+      display: flex;
+      align-items: center;
+      gap: 10px; /* home ↔ 화살표 ↔ shop 간 간격 */
+      font-family: 'Pretendard-Medium';
+      font-size: 15px;
+      color: #9D9D9D;
+    }
+
+    .top-bar-text img {
+      width: 12px;
+      height: auto;
+    }
+
+    /* 링크 스타일 */
+    .top-bar-text a {
+      color: #9D9D9D;
+      text-decoration: none;
+    }
+    .top-bar-text a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <!-- ✅ 상단 회색 박스 -->
+  <div class="top-bar">
+    <div class="top-bar-text">
+      <a href="main.html">home</a>
+      <img src="../assets/images/shop_arrow.png" alt="arrow">
+      <a href="shop.html">shop</a>
+    </div>
+  </div>
+
+  <div class="page" role="main" aria-label="chordism main empty canvas">
+    <!-- 상단 로고 -->
+    <img src="../assets/images/shop_logo.png" alt="Shop Logo" class="shop-logo">
+
+    <!-- 왼쪽 메뉴 -->
+    <nav class="top-menu">
+      <a href="shop.html" class="menu all-products">ALL Products</a>
+      <a href="shop_guitars.html" class="menu guitars">GUITARS</a>
+      <a href="shop_basses.html" class="menu basses">BASSES</a>
+    </nav>
+
+    <!-- 오른쪽 메뉴 -->
+    <nav class="right-menu">
+      <a href="login.html" class="menu login">Log IN</a>
+      <a href="bag.html" class="menu bag">BAG (0)</a>
+    </nav>
+  </div>
+</body>
+</html>

@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Chordism — shop</title>
+  <style>
+    /* reset */
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      height: 100%;
+      width: 100%;
+      background: #ffffff;
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+
+    .page {
+      width: 1920px;
+      height: 3982px;
+      margin: 0 auto;
+      background: #ffffff;
+      position: relative;
+    }
+
+    @media (max-width:1920px) {
+      .page {
+        transform: scale(0.9);
+        transform-origin: top center;
+      }
+    }
+
+    /* 폰트 불러오기 */
+    @font-face {
+      font-family: 'Pretendard-Regular';
+      src: url('../assets/fonts/Pretendard-Regular.woff2') format('woff2');
+      font-weight: 400;
+      font-style: normal;
+    }
+    @font-face {
+      font-family: 'Pretendard-SemiBold';
+      src: url('../assets/fonts/Pretendard-SemiBold.woff2') format('woff2');
+      font-weight: 600;
+      font-style: normal;
+    }
+    @font-face {
+      font-family: 'Pretendard-Medium';
+      src: url('../assets/fonts/Pretendard-Medium.woff2') format('woff2');
+      font-weight: 500;
+      font-style: normal;
+    }
+
+    .shop-logo {
+      display: block;
+      margin: 48px auto 0;
+      width: auto;
+      height: 80px;
+    }
+
+    .top-menu {
+      position: absolute;
+      top: 30px;
+      left: 30px;
+      display: flex;
+      gap: 65px;
+    }
+
+    .right-menu {
+      position: absolute;
+      top: 30px;
+      right: 30px;
+      display: flex;
+      gap: 65px;
+    }
+
+    .menu {
+      font-size: 15px;
+      color: #000000;
+      text-decoration: none;
+      cursor: pointer;
+    }
+
+    .all-products { font-family: 'Pretendard-SemiBold'; }
+    .guitars, .basses, .login, .bag { font-family: 'Pretendard-Regular'; }
+
+    .top-bar {
+      position: absolute;
+      top: 160px;
+      left: 0;
+      right: 0;
+      height: 52px;
+      background-color: #F4F4F4;
+      display: flex;
+      align-items: center;
+      padding-left: 70px;
+      z-index: 50;
+    }
+
+    .top-bar-text {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-family: 'Pretendard-Medium';
+      font-size: 15px;
+      color: #9D9D9D;
+    }
+
+    .top-bar-text img { width: 12px; height: auto; }
+    .top-bar-text a { color: #9D9D9D; text-decoration: none; }
+    .top-bar-text a:hover { text-decoration: underline; }
+
+    /* 메인 Snoopy 이미지 위치 */
+    .snoopy-detail-img {
+      position: absolute;
+      top: calc(160px + 52px + 127px);
+      left: 90px;
+      width: auto;
+      height: auto;
+    }
+
+    /* 상품명 및 가격 */
+    .product-info {
+      position: absolute;
+      top: calc(160px + 52px + 127px);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .product-name {
+      font-family: 'Pretendard-SemiBold';
+      font-size: 40px;
+      color: #000000;
+    }
+
+    .product-price {
+      font-family: 'Pretendard-Medium';
+      font-size: 35px;
+      color: #000000;
+      margin-top: 45px;
+    }
+
+    /* ADD TO BAG 버튼 */
+    .add-to-bag {
+      width: 551px;
+      height: 67px;
+      background-color: #000000;
+      color: #ffffff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: 'Pretendard-SemiBold';
+      font-size: 20px;
+      margin-top: 260px;
+      cursor: pointer;
+      text-decoration: none;
+    }
+
+    /* BUY NOW 버튼 (테두리만) */
+    .buy-now {
+      width: 551px;
+      height: 67px;
+      border: 2px solid #000000;
+      color: #000000;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: 'Pretendard-SemiBold';
+      font-size: 20px;
+      margin-top: 33px;
+      cursor: pointer;
+      text-decoration: none;
+    }
+
+    /* snoopyDetail 아래 3개 이미지 */
+    .snoopy-detail-row {
+      position: absolute;
+      display: flex;
+      gap: 15px;
+    }
+
+    .snoopy-detail-row img {
+      width: auto;
+      height: auto;
+    }
+
+  </style>
+</head>
+<body>
+  <div class="top-bar">
+    <div class="top-bar-text">
+      <a href="main.html">home</a>
+      <img src="../assets/images/shop_arrow.png" alt="arrow">
+      <a href="shop.html">shop</a>
+    </div>
+  </div>
+
+  <div class="page" role="main" aria-label="chordism main empty canvas">
+    <img src="../assets/images/shop_logo.png" alt="Shop Logo" class="shop-logo">
+
+    <nav class="top-menu">
+      <a href="shop.html" class="menu all-products">ALL Products</a>
+      <a href="shop_guitars.html" class="menu guitars">GUITARS</a>
+      <a href="shop_basses.html" class="menu basses">BASES</a>
+    </nav>
+
+    <nav class="right-menu">
+      <a href="login.html" class="menu login">Log IN</a>
+      <a href="bag.html" class="menu bag">BAG (0)</a>
+    </nav>
+
+    <!-- 메인 Snoopy 이미지 -->
+    <img src="../assets/images/guitar/snoopyDetail.png" alt="Snoopy Detail" class="snoopy-detail-img" id="main-snoopy">
+
+    <!-- 상품명, 가격, ADD TO BAG, BUY NOW 버튼 -->
+    <div class="product-info" id="product-info">
+      <div class="product-name">Fender American Ultra Stratocaster HSS Artic Pearl</div>
+      <div class="product-price">KR₩3,149,986</div>
+      <a href="#" class="add-to-bag">ADD TO BAG</a>
+      <a href="#" class="buy-now">BUY NOW</a>
+    </div>
+
+    <!-- snoopyDetail 아래 3개 이미지 -->
+    <div class="snoopy-detail-row" id="detail-row">
+      <img src="../assets/images/guitar/snoopyDetail1.png" alt="Snoopy Detail 1">
+      <img src="../assets/images/guitar/snoopyDetail2.png" alt="Snoopy Detail 2">
+      <img src="../assets/images/guitar/snoopyDetail3.png" alt="Snoopy Detail 3">
+    </div>
+
+  </div>
+
+  <script>
+    const mainImg = document.getElementById('main-snoopy');
+    const detailRow = document.getElementById('detail-row');
+    const productInfo = document.getElementById('product-info');
+
+    mainImg.onload = () => {
+      const mainHeight = mainImg.offsetHeight;
+      const mainWidth = mainImg.offsetWidth;
+
+      // snoopyDetail 아래 이미지 위치
+      detailRow.style.top = `${160 + 52 + 127 + mainHeight + 28}px`;
+      detailRow.style.left = '90px';
+
+      // 상품 정보 위치 조정
+      productInfo.style.left = `${90 + mainWidth + 45}px`;
+    };
+  </script>
+</body>
+</html>

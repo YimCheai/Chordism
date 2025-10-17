@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Chordism — Main</title>
+  <style>
+    * {box-sizing: border-box; margin: 0; padding: 0;}
+    html, body {
+      height: 100%;
+      width: 100%;
+      background: #ffffff;
+      font-family: 'Pretendard-Regular', system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      overflow-x: hidden;
+    }
+
+    @font-face {
+      font-family: 'Pretendard-Regular';
+      src: url('../assets/fonts/Pretendard-Regular.woff2') format('woff2');
+      font-weight: normal;
+      font-style: normal;
+    }
+
+    @font-face {
+      font-family: 'Pretendard-Medium';
+      src: url('../assets/fonts/Pretendard-Medium.woff2') format('woff2');
+      font-weight: 500;
+      font-style: normal;
+    }
+
+    .page {
+      width: 100%;
+      background: #ffffff;
+    }
+
+    .navbar {
+      display: flex;
+      justify-content: flex-start;
+      align-items: center;
+      gap: 40px;
+      padding: 25px 60px;
+      font-family: 'Pretendard-Regular';
+      font-size: 15px;
+      color: #000000;
+      position: fixed;
+      top: 0;
+      left: 0;
+      z-index: 10;
+    }
+
+    .navbar a {
+      color: #000000;
+      text-decoration: none;
+      transition: opacity 0.2s;
+    }
+
+    .navbar a:hover {
+      opacity: 0.6;
+    }
+
+    .main-img, .main-img2, .main-img3 {
+      width: 100%;
+      height: auto;
+      display: block;
+      object-fit: cover;
+    }
+
+    .see-more {
+      width: 100%;
+      height: 63px;
+      background: #000000;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .see-more a {
+      font-family: 'Pretendard-Medium';
+      font-size: 20px;
+      color: #ffffff;
+      text-decoration: none;
+      letter-spacing: 1px;
+      transition: opacity 0.2s;
+    }
+
+    .see-more a:hover {
+      opacity: 0.7;
+    }
+  </style>
+</head>
+<body>
+  <div class="page" role="main" aria-label="chordism main canvas">
+
+    <!-- 상단 메뉴 -->
+    <nav class="navbar">
+      <a href="shop.html">SHOP</a>
+      <a href="login.html">LOG IN</a>
+      <a href="board.html">BOARD</a>
+      <a href="bag.html">BAG(0)</a>
+    </nav>
+
+    <!-- 이미지 1 -->
+    <img src="../assets/images/main.png" alt="Chordism main image" class="main-img" />
+
+    <!-- 이미지 2 -->
+    <img src="../assets/images/main2.png" alt="Chordism main second image" class="main-img2" />
+
+    <!-- SEE MORE 버튼 -->
+    <div class="see-more">
+      <a href="shop.html">SEE MORE</a>
+    </div>
+
+    <!-- 이미지 3 -->
+    <img src="../assets/images/main3.png" alt="Chordism main third image" class="main-img3" />
+
+  </div>
+</body>
+</html>
